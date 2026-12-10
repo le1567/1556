@@ -23,6 +23,7 @@ hls.js 与 Google Fonts 走 CDN，需要联网。
 ## 文件说明
 
 - `index.html` — 主界面（约 61 KB，样式内联）
-- `工具.html` — 附带的小工具页，与 `jizhang`、`kaifa` 仓库中的同名文件字节数一致（11295），应为同一份副本
 - `docs/index.html` — 另一份页面，用途待确认
 - `.trae/` — IDE 配置，属于本地产物，不应提交
+
+原根目录的 `工具.html`（与 `jizhang`、`kaifa` 中的副本完全一致）已删除，统一由 `kaifa` 仓库维护。
